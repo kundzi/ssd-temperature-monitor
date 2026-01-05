@@ -1,0 +1,15 @@
+{
+  "update_interval": 5,
+  "window_position": [10, 10],
+  "font_size": 12,
+  "font_family": "Consolas",
+  "window_opacity": 0.9,
+  "color_thresholds": {
+    "green": 60,
+    "yellow": 80,
+    "orange": 90
+  },
+  "background_color": "#000000",
+  "show_labels": true,
+  "show_console": false
+}
